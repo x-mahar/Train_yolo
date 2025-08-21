@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDE/editor settings
+.idea/
+.vscode/
+
+# YOLO training outputs
+runs/
+*.pt
+*.onnx
+*.engine
+*.trt
+*.mlmodel
+*.tflite
+
+# Datasets cache
+*.cache
+
+# Ultralytics repo (if cloned accidentally)
+ultralytics/
+
+yolo_training/images/
+yolo_training/labels/

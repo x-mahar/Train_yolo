@@ -1,0 +1,25 @@
+# YOLOv11 Shape Detection Config
+path: D:/coding/python/TTi-i2i/yolo_training  # Root dataset path
+train: images/train
+val: images/val
+
+# Class Definitions (17 geometric shapes)
+nc: 17
+names: 
+  - hexagon
+  - kite
+  - nonagon
+  - octagon
+  - oval
+  - parallelogram
+  - pentagon
+  - rectangle
+  - rhombus
+  - semicircle
+  - square
+  - star
+  - trapezoid
+  - triangle
+  - circle
+  - decagon
+  - heptagon
